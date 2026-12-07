@@ -40,8 +40,7 @@ $.fn.classOnScroll = function (distance = 0, scrolledClass = "scrolled") {
         let checkOnLoad = $.proxy(checkElement, el);
         checkOnLoad();
 
-        // On scroll check position
-        $(window).scroll($.proxy(checkElement, el));
+        window.addEventListener('scroll', checkOnLoad, { passive: true });
     });
 
 };
