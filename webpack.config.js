@@ -58,12 +58,14 @@ Encore.setOutputPath('assets/build')
         wp: 'window wp',
     })
 
+    //> Entry points
     .addEntry('theme', themeAssets)
     .addEntry('backtotop', ['./.dev/js/backtotop.js'])
     .addEntry('lightbox', ['./.dev/js/lightbox.js', './.dev/scss/lightbox.scss'])
     .addEntry('swiper', ['./.dev/js/swiper.js', './.dev/scss/swiper.scss'])
     .addStyleEntry('editor-styles', ['./.dev/scss/editor-styles.scss'])
     .addStyleEntry('fonts', ['./.dev/scss/fonts.scss'])
+    //< Entry points
 
     .copyFiles({
         from: './.dev/images',
