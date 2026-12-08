@@ -27,9 +27,6 @@ final class wp_enqueue_scripts
         // Lightbox
         AssetsHelper::addEntryPointAssets('lightbox', true);
 
-        // FontAwesome
-        AssetsHelper::addEntryPointAssets('fontawesome', true);
-
         // Register and enqueue fonts
         AssetsHelper::enqueueDeferredStyle(AssetsHelper::getAssetUrl('wp-content/themes/'.ThemeHelper::getTheme().'/assets/build/fonts.css'), 'fonts');
     }
