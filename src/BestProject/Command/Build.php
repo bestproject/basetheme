@@ -158,9 +158,9 @@ class Build
             "Theme Name: Basetheme"           => "Theme Name: " . ucfirst($this->name),
             '"basetheme"'                     => '"' . $this->name . '"',
             '"name": "bestproject/basetheme"' => '"name": "bestproject/' . strtolower($this->name) . '"',
-            'use BaseTheme'                   => 'use ' . $this->namespace,
-            'BaseTheme\\'                   => $this->namespace.'\\',
-            'BaseTheme'                   => $this->namespace,
+            'use Basetheme'                   => 'use ' . $this->namespace,
+            'Basetheme\\'                   => $this->namespace.'\\',
+            'Basetheme'                   => $this->namespace,
             'basetheme'                   => $this->name,
         ];
 
@@ -182,23 +182,23 @@ class Build
 
         $strings = [
             "'basetheme'"              => "'$this->name'",
-            'namespace BaseTheme\\'    => "namespace $this->namespace\\",
-            'namespace BaseTheme;'     => "namespace $this->namespace;",
-            '@package BaseTheme\\'     => "@package $this->namespace\\",
-            'use BaseTheme'            => "use $this->namespace",
+            'namespace Basetheme\\'    => "namespace $this->namespace\\",
+            'namespace Basetheme;'     => "namespace $this->namespace;",
+            '@package Basetheme\\'     => "@package $this->namespace\\",
+            'use Basetheme'            => "use $this->namespace",
             "'basetheme-google-fonts'" => "'{$this->name}-google-fonts'",
-            'BaseTheme'                => $this->namespace,
+            'Basetheme'                => $this->namespace,
             'basetheme'                => $this->name,
         ];
 
         // Replace in files
-        foreach (glob($this->base . '/src/BaseTheme/{*,*/,*/*/,*/*/*/}*.php', GLOB_BRACE) as $path) {
+        foreach (glob($this->base . '/src/Basetheme/{*,*/,*/*/,*/*/*/}*.php', GLOB_BRACE) as $path) {
             $this->replaceInFile($path, $strings);
         }
 
         // Rename namespace directory
-        if ( is_dir($this->base . '/src/BaseTheme') ) {
-            rename($this->base . '/src/BaseTheme', $this->base . '/src/'.$this->namespace);
+        if ( is_dir($this->base . '/src/Basetheme') ) {
+            rename($this->base . '/src/Basetheme', $this->base . '/src/'.$this->namespace);
         }
 
     }
@@ -214,8 +214,8 @@ class Build
 
         $strings = [
             "'basetheme'"   => "'$this->name'",
-            'use BaseTheme' => "use $this->namespace",
-            'BaseTheme'     => $this->namespace,
+            'use Basetheme' => "use $this->namespace",
+            'Basetheme'     => $this->namespace,
         ];
 
         // Replace in files

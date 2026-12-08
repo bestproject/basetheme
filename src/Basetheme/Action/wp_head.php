@@ -1,6 +1,6 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 /**
  * Methods running in wp_head action.

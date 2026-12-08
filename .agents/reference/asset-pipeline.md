@@ -31,7 +31,7 @@
 - If `entrypoints.json` or `manifest.json` is missing, it throws `RuntimeException`. In that case, run `npm run build`.
 
 ## Custom blocks (`@wordpress/scripts`)
-- Build-in blocks are preferred over custom ones. Create custom blocks only when necessary and with prior user acceptance.
+- Built-in blocks are preferred over custom ones. Create custom blocks only when necessary and with prior user acceptance.
 - Sources are in `.dev/blocks/<block>/`, configured by `.dev/blocks/webpack.config.js` (IIFE output).
 - `npm run wp:build` (or `wp:start`) outputs `blocks/wp/<block>/` plus `blocks/wp/blocks-manifest.php`, and copies
   the PHP.

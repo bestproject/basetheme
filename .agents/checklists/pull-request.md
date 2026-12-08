@@ -3,7 +3,7 @@
 ## Before you open it
 - [ ] `checklists/implementation.md` is complete.
 - [ ] `checklists/security.md` is complete (if PHP, forms or data handling changed).
-- [ ] `checklists/accessibility.md` is complete (if markup or interaction changed).
+- [ ] `checklists/accessibility.md` is complete (if markup or interaction changed, if required in `AGENTS.md`).
 - [ ] `checklists/responsive.md` is complete (if anything visual changed).
 
 ## Build and quality

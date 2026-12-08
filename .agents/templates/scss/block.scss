@@ -2,7 +2,7 @@
 // Create with: composer make block-style <namespace/block> <ClassName>
 // Location: .dev/scss/components/block/_<block>.scss
 // Registered automatically in _theme.scss and editor-styles.scss (//> Blocks).
-// Each `.is-style-<name>` must match a register_block_style() name in src/BaseTheme/Block/Style/<ClassName>.php.
+// Each `.is-style-<name>` must match a register_block_style() name in src/Basetheme/Block/Style/<ClassName>.php.
 // Remove this header comment after copying.
 
 .wp-block-block-name {

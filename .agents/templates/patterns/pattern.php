@@ -2,7 +2,7 @@
 /**
  * Title: Pattern Title
  * Slug: basetheme/pattern-slug
- * Categories: BaseTheme
+ * Categories: Basetheme
  * Description: Short English description of the pattern.
  * Keywords: keyword, another
  * Viewport Width: 1400

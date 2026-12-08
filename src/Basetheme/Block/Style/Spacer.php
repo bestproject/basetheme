@@ -1,6 +1,6 @@
 <?php
 
-namespace BaseTheme\Block\Style;
+namespace Basetheme\Block\Style;
 
 use BestProject\AutoRegister;
 

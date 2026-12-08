@@ -1,21 +1,21 @@
 <?php
 
-use BaseTheme\Action\admin_init;
-use BaseTheme\Action\after_setup_theme;
-use BaseTheme\Action\customize_register;
-use BaseTheme\Action\init;
-use BaseTheme\Action\widgets_init;
-use BaseTheme\Action\wp_enqueue_scripts;
-use BaseTheme\Action\wp_footer;
-use BaseTheme\Action\wp_head;
+use Basetheme\Action\admin_init;
+use Basetheme\Action\after_setup_theme;
+use Basetheme\Action\customize_register;
+use Basetheme\Action\init;
+use Basetheme\Action\widgets_init;
+use Basetheme\Action\wp_enqueue_scripts;
+use Basetheme\Action\wp_footer;
+use Basetheme\Action\wp_head;
 //> Block styles use
-use BaseTheme\Block\Style\Spacer as SpacerStyles;
+use Basetheme\Block\Style\Spacer as SpacerStyles;
 //< Block styles use
 //> Blocks use
 use BestProject\Block\BootstrapCollection;
 //< Blocks use
-use BaseTheme\Action\wp_default_scripts;
-use BaseTheme\Action\enqueue_block_assets;
+use Basetheme\Action\wp_default_scripts;
+use Basetheme\Action\enqueue_block_assets;
 use BestProject\Feature;
 use BestProject\NavWalker\Bootstrap5NavWalker;
 use BestProject\NavWalker\OffcanvasNavWalker;

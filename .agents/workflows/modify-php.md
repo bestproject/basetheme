@@ -8,8 +8,8 @@ Reference: `../reference/php-architecture.md`, `../reference/hooks.md`.
    change `src/BestProject`.
 2. **Choose where the new code goes:**
    - Hook callback: a method on the action class named after the hook,
-     `src/BaseTheme/Action/<hook_name>.php`. Create that class from `../templates/php/action.php` if it does not exist.
-   - Domain logic or a helper: a class in `src/BaseTheme/<Area>/<ClassName>.php` (`../templates/php/class.php`).
+     `src/Basetheme/Action/<hook_name>.php`. Create that class from `../templates/php/action.php` if it does not exist.
+   - Domain logic or a helper: a class in `src/Basetheme/<Area>/<ClassName>.php` (`../templates/php/class.php`).
    - Block styles: `composer make block-style` (see `create-block.md`).
    - Framework features (comments, emoji, security, and so on): toggle them in the `// Features` section of
      `functions.php`.
@@ -17,7 +17,7 @@ Reference: `../reference/php-architecture.md`, `../reference/hooks.md`.
    - Use `public static` methods with typed parameters and return types.
    - Sanitize input, escape output, and add nonces and capability checks to handlers.
    - Make strings translatable.
-   - Do not use raw SQL or inline `<script>`.
+   - Do not use raw SQL, avoid inline `<script>`.
 4. **Register it** in `functions.php`. Add a `use` statement at the top, then
    `add_action('<hook>', [<Class>::class, '<method>'], <priority>, <args>);` in the matching section.
    Keep `functions.php` free of logic.

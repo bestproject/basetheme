@@ -10,4 +10,4 @@
 - Use the registered image sizes (`thumbnail`, `medium`, `large`) instead of full-size originals where you can.
 - Webpack inlines small images (< 5 KB) as data URIs. Keep the source images in `./.dev/images` optimized.
 - Do not reintroduce assets that the theme disables (jQuery Migrate, emoji, feeds).
-- If a php build-in function can be used, prefer it over a PHP library or custom function.
+- If a php built-in function can be used, prefer it over a PHP library or custom function.

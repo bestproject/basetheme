@@ -77,13 +77,13 @@ export default function Edit({ attributes, setAttributes }) {
     return (
         <>
             <InspectorControls>
-                <PanelBody title={__('Settings', 'bestproject')}>
+                <PanelBody title={__('Settings', 'basetheme')}>
                     <SelectControl
-                        label={__('Variant', 'bestproject')}
+                        label={__('Variant', 'basetheme')}
                         value={variant}
                         options={[
-                            { label: __('Default', 'bestproject'), value: '' },
-                            { label: __('Highlighted', 'bestproject'), value: 'highlighted' },
+                            { label: __('Default', 'basetheme'), value: '' },
+                            { label: __('Highlighted', 'basetheme'), value: 'highlighted' },
                         ]}
                         onChange={(value) => setAttributes({ variant: value })}
                     />
@@ -114,7 +114,7 @@ export default function Save({ attributes }) {
 ## After you create it
 1. Run `npm run wp:build`.
 2. Register JS translations for the `basetheme-block-name-editor-script` handle with `wp_set_script_translations()`, from a
-   `src/BaseTheme` class hooked on `init`. Do not edit `src/BestProject`.
+   `src/Basetheme` class hooked on `init`. Do not edit `src/BestProject`.
 3. Run `npm run wp:translate` and `npm run wp:translate:json`.
 4. Test in the editor: insert, save, reload with no validation error. Then check the front end.
 

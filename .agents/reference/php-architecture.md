@@ -2,7 +2,7 @@
 
 ## Autoloading
 Composer PSR-4 with root `""` → `src/`. The namespace is the path under `src/`:
-`BaseTheme\Action\init` → `src/BaseTheme/Action/init.php`.
+`Basetheme\Action\init` → `src/Basetheme/Action/init.php`.
 
 ## `functions.php` (loader)
 - `use` statements for every class it references
@@ -12,7 +12,7 @@ Composer PSR-4 with root `""` → `src/`. The namespace is the path under `src/`
 - feature toggles (`Feature\X::method()`)
 - marker comments used by `composer make` (see `../rules/wordpress.md`)
 
-## `src/BaseTheme` (theme code)
+## `src/Basetheme` (theme code)
 | Class | Purpose |
 |---|---|
 | `Action\after_setup_theme` | Theme supports, **color palette**, **font sizes**, menus, editor styles, image sizes, text domains, sample data on switch |
@@ -54,4 +54,4 @@ Composer PSR-4 with root `""` → `src/`. The namespace is the path under `src/`
 | `Customize\Control\*` | Pattern / post / category pickers |
 | `Command\Build`, `Command\Make` | Composer scripts (see `commands.md`) |
 
-If framework behavior needs to change, wrap or extend it from `src/BaseTheme`, or ask first.
+If framework behavior needs to change, wrap or extend it from `src/Basetheme`, or ask first.

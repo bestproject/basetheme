@@ -1,8 +1,8 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
-use BaseTheme\Constants;
+use Basetheme\Constants;
 use BestProject\Helper\AssetsHelper;
 use BestProject\Helper\ThemeHelper;
 use Exception;

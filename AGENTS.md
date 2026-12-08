@@ -5,7 +5,7 @@ rules for the area you are changing.
 
 ## Quick commands
 - Install deps: `npm ci` (and `composer install`)
-- Start dev build (once): `npm run watch`
+- Start dev build (once): `npm run dev`
 - Start dev build (and watch for changes): `npm run watch`
 - Build production assets: `npm run build`
 - Build custom blocks: `npm run wp:build`

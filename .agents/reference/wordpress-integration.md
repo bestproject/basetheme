@@ -36,8 +36,8 @@ Keep both tables in sync with `$theme-colors` / `$font-sizes` in `.dev/scss/_var
 
 ## Image sizes
 `thumbnail` 150×150 (crop), `medium` 960×540 (crop), `large` 2304×1296 (crop). The `1536x1536` and `2048x2048` sizes
-are removed. `afterSwitchTheme()` updates the related options. If necessary update the defined image sizes to 
-optimize output. 
+are removed. `afterSwitchTheme()` updates the related options. If benefits performance without lose in quality, 
+after user acceptance, change defined image sizes to optimize output. 
 
 ## Customizer
 - `title_tagline`: `logo` (image, stored as an option) and `copyrights` (textarea)
@@ -53,7 +53,7 @@ optimize output.
 
 ## Blocks
 - Custom block collection: `BestProject\Block\BootstrapCollection::register` on `init`.
-- Block styles: `BaseTheme\Block\Style\*::register` on `init`.
+- Block styles: `Basetheme\Block\Style\*::register` on `init`.
 - `should_load_separate_core_block_assets` is `true`, so core block CSS loads only when the block is used.
 
 ## Templates

@@ -9,7 +9,7 @@
   jQuery.
 - Get Bootstrap JS with `import * as bootstrap from 'bootstrap'` or named imports (for example,
   `import { Offcanvas } from 'bootstrap'`).
-- Do not inline `<script>` in PHP templates. Pass data with `wp_localize_script` / `wp_add_inline_script`.
+- Avoid inline `<script>` in PHP templates. Pass data with `wp_localize_script` / `wp_add_inline_script`.
 - Production builds strip `console.*` (`drop_console`), so do not rely on console output for behavior.
 - Use passive listeners for scroll and touch handlers (`{ passive: true }`).
 - `./.dev/js/dev.js` and `./.dev/scss/dev.scss` are development-only. Never put production behavior there.

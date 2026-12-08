@@ -23,7 +23,7 @@ A **hybrid** WordPress theme:
 ```
 functions.php                 Loader: `use` statements + add_action/add_filter + feature toggles. No logic.
   │
-  ├── src/BaseTheme/          Theme-specific code (edit here)
+  ├── src/Basetheme/          Theme-specific code (edit here)
   │     ├── Action/<hook>     One final class per WordPress hook, with static callbacks
   │     ├── Block/Style/      Block-style registrations (AutoRegister)
   │     └── Constants.php
@@ -43,7 +43,7 @@ templates (*.php, template-parts/, patterns/)  Render only
 
 ## Request flow (front end)
 1. WordPress loads `functions.php`. It requires `vendor/autoload.php` and dies if `composer install` has not run.
-2. Hooks registered in `functions.php` call static methods in `BaseTheme\Action\*`.
+2. Hooks registered in `functions.php` call static methods in `Basetheme\Action\*`.
 3. `wp_enqueue_scripts::theme()` enqueues entry points through `AssetsHelper` from `assets/build/entrypoints.json`.
 4. The template (`front-page.php` / `singular.php` / `index.php`) renders `get_header()`, the post content
    (`the_content`) and `get_footer()`.
@@ -52,5 +52,5 @@ templates (*.php, template-parts/, patterns/)  Render only
 
 ## The theme is a base template
 `basetheme` is meant to be copied and renamed. `composer build` (`BestProject\Command\Build`, run on
-`post-autoload-dump`) replaces `BaseTheme` / `basetheme` with the new theme's name and renames `src/BaseTheme`.
+`post-autoload-dump`) replaces `Basetheme` / `basetheme` with the new theme's name and renames `src/Basetheme`.
 It refuses to run while the directory is still named `basetheme`.

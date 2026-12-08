@@ -1,4 +1,4 @@
-# Agent guide — BaseTheme
+# Agent guide — Basetheme
 
 This directory is the source of truth for AI agents working on this theme. `../AGENTS.md` is only a short pointer to it.
 
@@ -7,6 +7,15 @@ This directory is the source of truth for AI agents working on this theme. `../A
 - **Stack:** PHP `8.4+`, WordPress `7.1+`, JavaScript (ES modules), SCSS, Webpack Encore, `@wordpress/scripts` for custom blocks.
 - **Framework:** Bootstrap `5.3`.
 - **Languages:** `pl_PL`, `en_GB`. Every user-facing string must be translatable, with English as the source language.
+- **Accessibility:** as stated in `AGENTS.md`
+- **Dark mode:** as stated in `AGENTS.md`
+
+## Requirements
+- **PHP:** `8.4+`
+- **WordPress:** `7.1+`
+- **Node.js:** `18+`
+- **npm:** `9+`
+- **WP CLI:** `3+`
 
 ## Quick commands
 | Task | Command |
@@ -63,8 +72,8 @@ See [reference/commands.md](reference/commands.md) for the full list.
 [architecture](reference/architecture.md) · [directory-structure](reference/directory-structure.md) · [php-architecture](reference/php-architecture.md) · [asset-pipeline](reference/asset-pipeline.md) · [scss-architecture](reference/scss-architecture.md) · [javascript-architecture](reference/javascript-architecture.md) · [wordpress-integration](reference/wordpress-integration.md) · [hooks](reference/hooks.md) · [translations](reference/translations.md) · [commands](reference/commands.md)
 
 ### templates/ — starting points for new files
-- `php/class.php`: generic class in `src/BaseTheme`
-- `php/action.php`: hook-named action class in `src/BaseTheme/Action`
+- `php/class.php`: generic class in `src/Basetheme`
+- `php/action.php`: hook-named action class in `src/Basetheme/Action`
 - `scss/component.scss`: component partial
 - `scss/block.scss`: block / block-style partial
 - `blocks/README.md`: custom block skeleton (block.json, index/edit/save)
@@ -74,4 +83,4 @@ See [reference/commands.md](reference/commands.md) for the full list.
 [implementation](checklists/implementation.md) · [security](checklists/security.md) · [accessibility](checklists/accessibility.md) · [responsive](checklists/responsive.md) · [pull-request](checklists/pull-request.md)
 
 ## Naming note
-`BaseTheme` / `basetheme` is the placeholder name of the theme. `composer build` (run automatically on `post-autoload-dump`) renames it in a derived theme. For example, the `zamek` theme uses `src/Zamek`. In a derived theme, read `BaseTheme` in these docs as the theme namespace.
+`Basetheme` / `basetheme` is the placeholder name of the theme. `composer build` (run automatically on `post-autoload-dump`) renames it in a derived theme. For example, the `zamek` theme uses `src/Zamek`. In a derived theme, read `Basetheme` in these docs as the theme namespace.

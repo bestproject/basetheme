@@ -9,7 +9,7 @@ Spec: https://developer.wordpress.org/themes/patterns/registering-patterns/
 2. Fill in the header:
    - `Title:` is a human-readable English title.
    - `Slug:` is `basetheme/<pattern-slug>` (the theme slug, then a slash, then the file name).
-   - `Categories:` must include the theme category (`BaseTheme`), plus any core categories that apply.
+   - `Categories:` must include the theme category (`Basetheme`), plus any core categories that apply.
    - Optional: `Description`, `Keywords`, `Block Types`, `Viewport Width`, `Inserter`.
 3. Build the content from **core blocks** where you can (see `../rules/templating.md`). Use the palette color slugs
    and font-size slugs from `after_setup_theme.php`, not custom values.

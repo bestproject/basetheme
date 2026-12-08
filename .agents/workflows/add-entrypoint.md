@@ -18,7 +18,7 @@ allowed build-config change).
    ```
    Do not change any other configuration.
 3. **Enqueue it conditionally** from a PHP action class (for example, a new method on
-   `BaseTheme\Action\wp_enqueue_scripts`, hooked in `functions.php`):
+   `Basetheme\Action\wp_enqueue_scripts`, hooked in `functions.php`):
    ```php
    public static function slider(): void
    {

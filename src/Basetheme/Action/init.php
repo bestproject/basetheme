@@ -1,6 +1,6 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 /**
  * Init action.
@@ -22,7 +22,7 @@ class init
         // Register pattern category
         register_block_pattern_category(
             get_template_directory(),
-            ['label' => (string)wp_get_theme()]
+            ['label' => ucfirst(wp_get_theme()->get('Name'))]
         );
     }
 }

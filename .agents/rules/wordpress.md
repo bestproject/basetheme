@@ -2,7 +2,7 @@
 
 - Prefer WordPress APIs over custom implementations: `WP_Query`, `get_template_part`, `wp_enqueue_*`,
   `register_block_style`, `register_block_pattern_category`, `add_theme_support`, and the Customizer API.
-- Register every hook in `functions.php` and point it at a static method in `src/BaseTheme`
+- Register every hook in `functions.php` and point it at a static method in `src/Basetheme`
   (`[ClassName::class, 'method']`).
 - Keep the marker comments in `functions.php` intact. The `composer make` tooling inserts code before them:
   - `//> Block styles use` / `//< Block styles use`

@@ -4,14 +4,14 @@ Rules: `../rules/templating.md`, `../rules/scss.md`, `../rules/performance.md`.
 
 ## Add or change a color
 1. Add or update the entry in `add_theme_support('editor-color-palette', [...])` in
-   `src/BaseTheme/Action/after_setup_theme.php`, with `name` (translatable), `slug` and `color`.
+   `src/Basetheme/Action/after_setup_theme.php`, with `name` (translatable), `slug` and `color`.
 2. Register the same slug and value in `$theme-colors` in `.dev/scss/_variables.scss`.
 3. Rebuild (`npm run dev`), then check the editor palette, the front end and the `.has-<slug>-color` /
    `.has-<slug>-background-color` output.
 
 ## Add or change a font size
 1. Add or update the entry in `add_theme_support('editor-font-sizes', [...])` in
-   `src/BaseTheme/Action/after_setup_theme.php`, with `name`, `size` (in rem) and `slug`.
+   `src/Basetheme/Action/after_setup_theme.php`, with `name`, `size` (in rem) and `slug`.
 2. Register the same slug in `$font-sizes` in `.dev/scss/_variables.scss`.
 3. Rebuild and check it in the editor and on the front end.
 
@@ -29,7 +29,7 @@ Rules: `../rules/templating.md`, `../rules/scss.md`, `../rules/performance.md`.
 ## Fonts
 - Webfont imports go in `.dev/scss/fonts.scss` (the `fonts` entry, which is loaded deferred on the front end and in
   the block editor).
-- Add preload or preconnect tags in `BaseTheme\Action\wp_head::preload()` if advisable.
+- Add preload or preconnect tags in `Basetheme\Action\wp_head::preload()` if advisable.
 
 ## Verify
 Rebuild (`npm run dev`), then run `verify-changes.md`.

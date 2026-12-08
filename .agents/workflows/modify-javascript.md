@@ -1,6 +1,6 @@
 # Workflow: modify or add JavaScript
 
-Rules: `../rules/javascript.md`, `../rules/performance.md`, `../rules/accessibility.md`.
+Rules: `../rules/javascript.md`, `../rules/performance.md`, `../rules/accessibility.md` (if required in `AGENTS.md`).
 Reference: `../reference/javascript-architecture.md`, `../reference/asset-pipeline.md`.
 
 ## Steps
@@ -14,7 +14,7 @@ Reference: `../reference/javascript-architecture.md`, `../reference/asset-pipeli
      (`$.fn.<name>`), following the existing modules.
    - Imports and wiring go in the entry point.
    - Behavior used only on some pages needs a new entry point (`add-entrypoint.md`).
-3. **Pass server data** with `wp_localize_script` / `wp_add_inline_script` from a PHP action class. Never use an inline
+3. **Pass server data** with `wp_localize_script` / `wp_add_inline_script` from a PHP action class. Avoid inline
    `<script>` in templates.
 4. **Build:**
    ```bash

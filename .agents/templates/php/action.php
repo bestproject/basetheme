@@ -3,16 +3,16 @@
 /**
  * Template: action class for a WordPress hook.
  *
- * Location: src/BaseTheme/Action/<hook_name>.php. The class name must equal the hook name.
+ * Location: src/Basetheme/Action/<hook_name>.php. The class name must equal the hook name.
  * Register each method in functions.php:
  *
- *     use BaseTheme\Action\hook_name;
+ *     use Basetheme\Action\hook_name;
  *     add_action('hook_name', [hook_name::class, 'methodName']);
  *
  * Remove this header comment after copying.
  */
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 use BestProject\Helper\AssetsHelper;
 use Exception;
@@ -20,7 +20,7 @@ use Exception;
 /**
  * Methods running on the hook_name action.
  *
- * @package BaseTheme\Action
+ * @package Basetheme\Action
  */
 final class hook_name
 {

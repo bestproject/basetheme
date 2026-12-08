@@ -39,6 +39,6 @@ Feature classes register more filters internally (for example, `xmlrpc_enabled`,
 comment hooks).
 
 ## Adding a hook
-1. Add a method to `src/BaseTheme/Action/<hook>.php` (create the class from `../templates/php/action.php` if needed).
+1. Add a method to `src/Basetheme/Action/<hook>.php` (create the class from `../templates/php/action.php` if needed).
 2. Add the `use` line and `add_action` / `add_filter` in the matching section of `functions.php`.
 3. Update this table.

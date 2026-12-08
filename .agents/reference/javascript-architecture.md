@@ -36,5 +36,5 @@ same style for new modules, or write plain ES module exports for code that does 
 
 ## Passing data from PHP
 Use `wp_localize_script()` / `wp_add_inline_script()` from an action class, or data attributes on the markup.
-Never use an inline `<script>` in templates. (The commented-out `wp_footer::stickyMenu()` is legacy code, not a
+Avoid using inline `<script>` in templates. (The commented-out `wp_footer::stickyMenu()` is legacy code, not a
 pattern to copy.)

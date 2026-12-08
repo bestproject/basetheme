@@ -1,6 +1,6 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 use BestProject\Helper\AssetsHelper;
 use Exception;

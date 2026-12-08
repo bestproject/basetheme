@@ -4,7 +4,7 @@
 1. `mixins`, `functions` (theme)
 2. `~bootstrap/scss/functions`
 3. `variables`, `variables-dark` (theme overrides)
-4. `~bootstrap/scss/variables`, `~bootstrap/scss/variables-dark` (Bootstrap defaults, `!default`)
+4. `~bootstrap/scss/variables`, `~bootstrap/scss/_variables-dark` (Bootstrap defaults, `!default`)
 5. `bootstrap` (`.dev/scss/_bootstrap.scss`, the Bootstrap import list)
 6. `theme` (`.dev/scss/_theme.scss`, all theme partials)
 
@@ -20,8 +20,7 @@
 | `//> Pages` … `//< Pages` | `pages/` | none |
 | `//> Plugins` … `//< Plugins` | `extensions/` | `composer make plugin-style <name>` |
 
-The generators insert the import just before the closing `//<` marker. Only `block-style` also updates
-`editor-styles.scss`, which has a `//> Blocks` … `//< Blocks` section.
+The generators insert the import just before the closing `//<` marker.
 
 ## Existing partials
 - **tools:** `_layout.scss` (`.hide-light` / `.hide-dark`, `--container-width`, nested container padding,

@@ -1,6 +1,6 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 /**
  * Register methods called at wp_footer action.

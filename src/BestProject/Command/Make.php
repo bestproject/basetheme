@@ -64,11 +64,11 @@ class Make
         $this->theme_path      = dirname(__DIR__, 3);
         $this->theme_root_path = dirname($this->theme_path, 3);
         $this->theme_name      = basename($this->theme_path);
-        $this->namespace  = ucfirst($this->theme_name);
+        $this->namespace       = ucfirst($this->theme_name);
 
         // If template can't be build
         if (!$this->canBuild()) {
-            $this->write("You are trying to build without changing template name. Change /wp-content/themes/basetheme to /wp-content/themes/YOUR_THEME_NAME and try again.");
+            self::write("You are trying to build without changing template name. Change /wp-content/themes/basetheme to /wp-content/themes/YOUR_THEME_NAME and try again.");
         }
 
     }

@@ -1,6 +1,6 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 class widgets_init
 {

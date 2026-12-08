@@ -1,5 +1,5 @@
 # SCSS rules
-
+- If the file `.dev/scss/_variables.scss` doesn't exist, perform `npm ci`.
 - Follow the existing structure: `components/`, `components/block/`, `extensions/`, `pages/`, `tools/`
   (see `../reference/scss-architecture.md`).
 - Use the project variables and mixins. Do not hardcode colors, spacing or breakpoints.
@@ -27,11 +27,11 @@
 - Use four spaces for indentation. Keep nesting at 5 levels or fewer (stylelint `max-nesting-depth`).
 - Do not modify `./.dev/scss/index.scss` (the entry point).
 - Lint with `npm run stylelint` and format with `npm run format`.
-- If a font needs to be added/changed, use `@fontsource-variable/*` or `@fontsource-variable/*` 
+- If a font needs to be added/changed, use `@fontsource-variable/*` or `@fontsource/*` 
   (e.g. `npm install @fontsource-variable/montserrat` or `npm install @fontsource/montserrat`)
 - Custom fonts register in `./.dev/scss/fonts.scss` by including them from the `node_modules` directory.
-- Don't user more than 2 fonts.
-- If a default font is to be changed declare it (change it) in `./.dev/scss/variables.scss` (`$font-family-sans-serif`)
-- If a font needs to be added, use  declare it in `./dev/scss/variables.scss` (`$font-family-serif`)
-  - For additional fonts create a proper variable in `./dev/scss/variables.scss` after `$font-family-serif`
+- Don't use more than 2 fonts (Icons fonts don't count).
+- If a default font is to be changed declare it (change it) in `./.dev/scss/_variables.scss` (`$font-family-sans-serif`)
+- If a font needs to be added, use  declare it in `./dev/scss/_variables.scss` (`$font-family-serif`)
+  - For additional fonts create a proper variable in `./dev/scss/_variables.scss` after `$font-family-serif`
 - Use dark theme colors and functionality only when specifically requested by a user in `AGENTS.md`

@@ -1,6 +1,6 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 use BestProject\Customize\Control\Pattern_Customize_Control;
 use WP_Customize_Manager;

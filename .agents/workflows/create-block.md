@@ -2,10 +2,12 @@
 
 Rules: `../rules/templating.md`, `../rules/scss.md`, `../rules/javascript.md`, `../rules/internationalization.md`.
 
+Creating a custom block requires explicit user confirmation.
+
 Decide which case applies, in this order of preference:
 1. A **core block** with existing styles is enough, so no work is needed.
 2. A **block style** (an `is-style-*` variant) on an existing block. See **A**.
-3. A **pattern** built from core or theme build-in blocks. See `create-pattern.md`.
+3. A **pattern** built from core or theme built-in blocks. See `create-pattern.md`.
 4. A **custom block**. Do this only when 1–3 cannot meet the requirement. See **B**.
 
 ---
@@ -19,13 +21,13 @@ Decide which case applies, in this order of preference:
    It creates:
    - `.dev/scss/components/block/_<block>.scss`, imported before `//< Blocks` in **both** `_theme.scss` and
      `editor-styles.scss`
-   - `src/BaseTheme/Block/Style/<ClassName>.php` (extends `BestProject\AutoRegister`)
+   - `src/Basetheme/Block/Style/<ClassName>.php` (extends `BestProject\AutoRegister`)
    - a `use ... as <ClassName>Styles;` line before `//< Block styles use`, and
      `add_action('init', [<ClassName>Styles::class, 'register']);` before `//< Block styles registration` in
      `functions.php`
 2. Fill in the generated `styles()` method. The generator leaves `name` and `label` empty. Use one
    `register_block_style()` call per variant, and make every label translatable (see
-   `src/BaseTheme/Block/Style/Spacer.php`).
+   `src/Basetheme/Block/Style/Spacer.php`).
 3. Style each variant in the SCSS partial as `.wp-block-<block>.is-style-<name>` (see `../templates/scss/block.scss`).
 4. Check the variant in both the editor and the front end.
 
@@ -50,7 +52,7 @@ Custom blocks live in `.dev/blocks/<block-name>/` and are built by `@wordpress/s
    npm run wp:build      # or: npm run wp:start (watch)
    ```
 6. Set up JS translations for the editor script handle (`<namespace>-<block-name>-editor-script`) with
-   `wp_set_script_translations()`. Put this call in a `src/BaseTheme` class hooked on `init` after block registration.
+   `wp_set_script_translations()`. Put this call in a `src/Basetheme` class hooked on `init` after block registration.
    Do not edit `src/BestProject/Block/BootstrapCollection.php`.
 7. Regenerate translations (`add-translation.md`).
 8. Verify (`verify-changes.md`). Check that the block inserts, saves, reloads without a "block validation" error, and

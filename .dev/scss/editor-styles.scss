@@ -15,10 +15,11 @@
 // Boostrap SASS default styles
 @import "bootstrap";
 
-// Components
+//> Components
 @import "components/link";
 @import "components/icons";
 @import "components/background";
+//< Components
 
 //> Blocks
 @import "components/block/buttons";

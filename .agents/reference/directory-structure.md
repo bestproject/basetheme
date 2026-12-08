@@ -41,7 +41,7 @@
 | `./parts` | Block template parts |
 | `./patterns` | Block patterns (`.php`, and optionally `.json` synced to `.php`) |
 | `./src/BestProject` | Framework classes and helpers. **Do not modify.** |
-| `./src/BaseTheme` | Theme classes and helpers. Add any new classes here. |
+| `./src/Basetheme` | Theme classes and helpers. Add any new classes here. |
 | `./template-parts` | Reusable PHP layout parts (navbar, footer, breadcrumbs, pagination) |
 | `./functions.php` | Loader holding hook and action assignments |
 | `./webpack.config.js` | Webpack Encore config. Register new entry points here. |

@@ -16,5 +16,5 @@ Rules: `../rules/scss.md`.
 3. Map the plugin markup onto Bootstrap with `@extend` where you can (see
    `.dev/scss/extensions/_contact-form-7.scss`: `.wpcf7-not-valid-tip` extends `.invalid-feedback`, and so on).
 4. If the plugin's markup needs changing (classes or attributes), use a filter that points at a class in
-   `src/BaseTheme` (see the pattern in `BestProject\Plugin\ContactForm7`). Do not edit the plugin.
+   `src/Basetheme` (see the pattern in `BestProject\Plugin\ContactForm7`). Do not edit the plugin.
 5. Verify (`verify-changes.md`), including the plugin's states (errors, success, empty).

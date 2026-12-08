@@ -9,6 +9,10 @@ These rules apply to every task.
 - If a requirement is ambiguous, state your assumption explicitly. Do not guess silently.
 - If the prompt is a question, answer it in detail and do not change the code.
 
+## Setup
+1. If `vendor` directory is missing, run `composer install` to install dependencies. 
+2. If `node_modules` directory is missing, run `npm ci` to install dependencies.
+
 ## Working order
 1. Find the matching workflow in `../workflows/` and follow it.
 2. Read the rules for every area you touch (PHP, SCSS, JS, templating, and so on).
@@ -16,6 +20,6 @@ These rules apply to every task.
 4. Finish with `../workflows/verify-changes.md` and the relevant `../checklists/`.
 
 ## Scope boundaries
-- Put new theme code in `./src/BaseTheme`. Do not modify `./src/BestProject` (the framework layer).
+- Put new theme code in `./src/Basetheme`. Do not modify `./src/BestProject` (the framework layer).
 - Do not modify `./assets`. It is build output.
 - Use four spaces for indentation in PHP, SCSS and JS (see `.prettierrc.json`).

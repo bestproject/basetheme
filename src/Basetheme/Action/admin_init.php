@@ -1,11 +1,11 @@
 <?php
 
-namespace BaseTheme\Action;
+namespace Basetheme\Action;
 
 
 use BestProject\Helper\AssetsHelper;
 use BestProject\Helper\ThemeHelper;
-use BaseTheme\Constants;
+use Basetheme\Constants;
 use Exception;
 use JsonException;
 

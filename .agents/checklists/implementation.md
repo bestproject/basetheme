@@ -4,10 +4,10 @@
 - [ ] The change does what was asked, and nothing outside that scope.
 - [ ] Ambiguities are resolved, with any assumptions stated.
 - [ ] Nothing changed in `./assets`, `./src/BestProject`, `./vendor`, `./node_modules` or `.dev/scss/index.scss`.
-- [ ] No dependency upgrades, build-config changes or renamed files or hooks (other than a required new entry point). If a change it requires an explicit user confirmation.
+- [ ] No dependency upgrades, build-config changes or renamed files or hooks (other than a required new entry point) unless a task requires it and a user confirms it.
 
 ## PHP
-- [ ] New code is in `src/BaseTheme`. `functions.php` only has `use` lines and hook assignments added.
+- [ ] New code is in `src/Basetheme`. `functions.php` only has `use` lines and hook assignments added.
 - [ ] Methods have parameter and return types, and the code is PHP 8.4 compatible (`composer test:compatibility`).
 - [ ] Templates only render. The logic is in classes.
 - [ ] Only WordPress APIs are used: no raw SQL, and no inline `<script>` except when it is explicitly required.

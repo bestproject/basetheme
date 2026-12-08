@@ -10,3 +10,4 @@
   `/* translators: */` comment when the meaning of a placeholder is not obvious.
 - After you add strings, regenerate the POT: `wp i18n make-pot . languages/<text-domain>.pot`
   (see `../workflows/add-translation.md`).
+- Theme translation for `basetheme` domain is handled by `loco-translate` WordPress plugin.

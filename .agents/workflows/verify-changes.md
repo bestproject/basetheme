@@ -6,7 +6,7 @@ Run this before you report any task as done. Rules: `../rules/testing.md`.
 ```bash
 composer test:compatibility   # PHP changes
 npm run stylelint             # SCSS changes
-npm run build                 # any asset change, production build must succeed
+npm run dev                   # any asset change, build must succeed
 npm run wp:build              # custom block changes
 ```
 
@@ -23,7 +23,7 @@ npm run wp:build              # custom block changes
 Go through the ones that apply:
 - `../checklists/implementation.md` (always)
 - `../checklists/security.md` (PHP, forms, data handling)
-- `../checklists/accessibility.md` (markup or interaction changes)
+- `../checklists/accessibility.md` (markup or interaction changes, if required in `AGENTS.md`)
 - `../checklists/responsive.md` (visual changes)
 - `../checklists/pull-request.md` (before you hand off)
 

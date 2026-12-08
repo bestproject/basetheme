@@ -11,4 +11,5 @@
 - Do not weaken the hardening in `functions.php` (`Feature\Security::*`: XML-RPC disabled, file editing disabled,
   public `/wp/v2/users` REST endpoints removed) unless the task explicitly requires it.
 - Treat `$_GET`, `$_POST`, `$_REQUEST`, `$_COOKIE` and `$_SERVER` as untrusted. Use `wp_unslash()` and then sanitize.
-- If possible perform a security lookup in known CVE databases on the plugins installed.
+- If possible perform a security lookup in known CVE databases on the plugins installed. If a plugin poses a threat, 
+  warn the user.

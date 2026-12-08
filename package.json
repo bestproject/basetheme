@@ -1,5 +1,5 @@
 {
-    "name": "BaseTheme",
+    "name": "Basetheme",
     "version": "1.0.0",
     "description": "WordPess theme build on Bootstrap 5",
     "type": "module",
@@ -7,7 +7,7 @@
         "test": "echo \"Error: no test specified\" && exit 1",
         "dev": "encore dev",
         "watch": "encore dev --watch",
-        "watch-prod": "npm encore prod --watch",
+        "watch-prod": "encore prod --watch",
         "prod": "encore prod",
         "build": "encore prod",
         "postinstall": "node .dev/js/build/postinstall.js",

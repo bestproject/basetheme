@@ -3,17 +3,17 @@
 /**
  * Template: generic theme class.
  *
- * Location: src/BaseTheme/<Area>/<ClassName>.php
+ * Location: src/Basetheme/<Area>/<ClassName>.php
  * Replace: <Area>, <ClassName>, the method names and the docblocks.
  * Remove this header comment after copying.
  */
 
-namespace BaseTheme\Area;
+namespace Basetheme\Area;
 
 /**
  * Short description of the class responsibility.
  *
- * @package BaseTheme\Area
+ * @package Basetheme\Area
  */
 final class ClassName
 {

@@ -39,15 +39,15 @@
 ## Generators (`composer make`, `BestProject\Command\Make`)
 | Command | Creates |
 |---|---|
-| `composer make block-style <ns/block> <ClassName>` | `.dev/scss/components/block/_<block>.scss` (imported in `_theme.scss` + `editor-styles.scss`), `src/<Theme>/Block/Style/<ClassName>.php`, and the `use` + `add_action('init', ...)` lines in `functions.php` |
+| `composer make block-style <ns/block> [<ClassName>]` | `.dev/scss/components/block/_<block>.scss` (imported in `_theme.scss` + `editor-styles.scss`), `src/<Theme>/Block/Style/<ClassName>.php`, and the `use` + `add_action('init', ...)` lines in `functions.php` |
 | `composer make plugin-style <name>` (alias `extension-style`) | `.dev/scss/extensions/_<name>.scss`, imported in `_theme.scss` |
 | `composer make component-style <name>` | `.dev/scss/components/_<name>.scss`, imported in `_theme.scss` |
 
 The generators insert lines before the `//<` markers. If a marker is missing, they throw a `RuntimeException`.
 
 ## Theme build (`composer build`, `BestProject\Command\Build`)
-Renames `BaseTheme` / `basetheme` to the directory name in the root files, `src/BaseTheme` and `template-parts`, then
-renames `src/BaseTheme`. It runs automatically on `post-autoload-dump`, and does nothing while the directory is still
+Renames `Basetheme` / `basetheme` to the directory name in the root files, `src/Basetheme` and `template-parts`, then
+renames `src/Basetheme`. It runs automatically on `post-autoload-dump`, and does nothing while the directory is still
 named `basetheme`.
 
 > Always use `npm run <script>`. `npm watch` / `npm build` are not valid npm commands.
