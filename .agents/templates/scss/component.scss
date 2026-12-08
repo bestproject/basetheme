@@ -1,0 +1,46 @@
+// Template: component partial
+// Create with: composer make component-style <component-name>
+// Location: .dev/scss/components/_<component-name>.scss
+// Registered automatically in _theme.scss (//> Components). Add it to editor-styles.scss by hand if it is needed in
+// the editor.
+// Remove this header comment after copying.
+
+.component-name {
+    padding: map-get($spacers, 3);
+    color: $body-color;
+    background-color: var(--#{$prefix}light);
+    border-radius: $border-radius;
+    @include anim();
+
+    @include media-breakpoint-up(md) {
+        padding: map-get($spacers, 4);
+    }
+
+    &__title,
+    .component-name-title {
+        margin-bottom: map-get($spacers, 2);
+        font-size: map-get($font-sizes, 4);
+    }
+
+    .component-name-icon {
+        width: to-rem(24);
+        height: to-rem(24);
+    }
+
+    a {
+        &:focus-visible {
+            outline: $focus-ring-width solid $focus-ring-color;
+            outline-offset: to-rem(2);
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+    }
+}
+
+@include theme-dark() {
+    .component-name {
+        background-color: var(--#{$prefix}dark);
+    }
+}
