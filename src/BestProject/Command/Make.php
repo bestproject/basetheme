@@ -249,6 +249,12 @@ CLASS_CODE;
                 "@import 'components/{$filename}';",
                 "{$this->theme_path}/.dev/scss/_theme.scss"
             );
+            // Add import in editor-styles.scss
+            self::insertFileText(
+                "//< Components",
+                "@import 'components/{$filename}';",
+                "{$this->theme_path}/.dev/scss/editor-styles.scss"
+            );
         }
 
     }
