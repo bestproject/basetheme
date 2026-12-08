@@ -30,39 +30,4 @@ final class admin_init
         add_editor_style(Constants::FONTS_URL);
     }
 
-    /**
-     * @throws JsonException
-     */
-    public static function syncPatterns(): void
-    {
-        $theme_name = (string)wp_get_theme();
-
-        // Check each pattern
-        $root = get_template_directory().'/patterns';
-        foreach (glob($root . '/*.json') as $path) {
-
-            $filename = pathinfo($path, PATHINFO_FILENAME);
-            $pattern_file = $root.'/'.$filename.'.php';
-
-            if( !is_file($pattern_file) || filemtime($path) > filemtime($pattern_file) ) {
-                $details = json_decode(file_get_contents($path), true, 512, JSON_THROW_ON_ERROR);
-                $title = $details['title'];
-                $content = $details['content'];
-                $slug = strtolower($theme_name.'/'.$filename);
-
-                $buffer = '<?php'.PHP_EOL;
-                $buffer.= '/**'.PHP_EOL;
-                $buffer.= " * Title: $title".PHP_EOL;
-                $buffer.= " * Slug: $slug".PHP_EOL;
-                $buffer.= " * Categories: $theme_name".PHP_EOL;
-                $buffer.= ' */'.PHP_EOL;
-                $buffer.= '?>'.PHP_EOL;
-                $buffer.= $content;
-
-                file_put_contents($pattern_file, $buffer);
-            }
-        }
-    }
-
-
 }

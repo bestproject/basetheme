@@ -44,7 +44,6 @@ add_action('init', [init::class, 'registerPostSupport']);
 add_action('init', [init::class, 'registerThemePatternsCategory']);
 add_action('widgets_init', [widgets_init::class, 'registerSidebars']);
 add_action('admin_init', [admin_init::class, 'registerEditorStyles']);
-add_action('admin_init', [admin_init::class, 'syncPatterns']);
 
 // Theme assets
 add_action('wp_head', [wp_head::class, 'preload']);
@@ -53,7 +52,7 @@ add_action('wp_default_scripts', [wp_default_scripts::class, 'removeJQueryMigrat
 add_action('enqueue_block_assets', [enqueue_block_assets::class, 'editor']);
 
 // Theme functions
-//add_action('wp_footer', [wp_footer::class, 'stickyMenu']);
+//add_action('wp_footer', [wp_footer::class, '<custom-wp_footer-hook>']);
 
 // Filters
 add_filter('nav_menu_submenu_css_class', [OffcanvasNavWalker::class, 'nav_menu_submenu_css_class'], 10, 3);
