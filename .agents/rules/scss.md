@@ -1,5 +1,4 @@
 # SCSS rules
-- If the file `.dev/scss/_variables.scss` doesn't exist, perform `npm ci`.
 - Follow the existing structure: `components/`, `components/block/`, `extensions/`, `pages/`, `tools/`
   (see `../reference/scss-architecture.md`).
 - Use the project variables and mixins. Do not hardcode colors, spacing or breakpoints.
@@ -32,6 +31,6 @@
 - Custom fonts register in `./.dev/scss/fonts.scss` by including them from the `node_modules` directory.
 - Don't use more than 2 fonts (Icons fonts don't count).
 - If a default font is to be changed declare it (change it) in `./.dev/scss/_variables.scss` (`$font-family-sans-serif`)
-- If a font needs to be added, use  declare it in `./dev/scss/_variables.scss` (`$font-family-serif`)
-  - For additional fonts create a proper variable in `./dev/scss/_variables.scss` after `$font-family-serif`
+- If a font needs to be added, use  declare it in `./.dev/scss/_variables.scss` (`$font-family-serif`)
+  - For additional fonts create a proper variable in `./.dev/scss/_variables.scss` after `$font-family-serif`
 - Use dark theme colors and functionality only when specifically requested by a user in `AGENTS.md`
