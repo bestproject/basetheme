@@ -1,5 +1,4 @@
 # PHP rules
-- If the file `vendor/autoload.php` doesn't exist, perform `composer install`.
 - Write code that is compatible with the PHP version in `composer.json` (`config.platform.php`, currently `8.4`).
   Check it with `composer test:compatibility`.
 - Prefer classes and methods in `./src/Basetheme` over plain functions. The exception is when a WordPress built-in
