@@ -21,4 +21,4 @@ Reference: `../reference/javascript-architecture.md`, `../reference/asset-pipeli
    npm run dev     # or: npm run watch
    ```
 5. **Verify** (`verify-changes.md`): no console errors, works with the keyboard, and works at every breakpoint. Also
-   confirm that `npm run build` (production) succeeds.
+   confirm that `npm run dev` succeeds.

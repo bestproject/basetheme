@@ -31,6 +31,6 @@ allowed build-config change).
    ```
    `addEntryPointAssets()` reads `assets/build/entrypoints.json`, enqueues the JS as script modules (and enqueues
    `jquery`), and enqueues the CSS. With `$defer = true`, it defers the CSS through `rel="preload"`.
-4. **Build:** run `npm run dev`, and also `npm run build`.
+4. **Build:** run `npm run dev`.
 5. **Verify** that the asset loads only on the intended pages (Network tab) and that there are no console errors
    (`verify-changes.md`).
