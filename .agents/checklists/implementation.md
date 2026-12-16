@@ -23,7 +23,7 @@
 ## JS
 - [ ] The code is an ES module, in `.dev/js/modules/` and imported from the right entry point.
 - [ ] Page-specific code is in its own entry point and enqueued conditionally.
-- [ ] There are no console errors. `npm run build` passes.
+- [ ] There are no console errors. `npm run dev` passes.
 
 ## Templating and content
 - [ ] Core blocks are preferred. Patterns have `Title`, `Slug` and `Categories` (including the theme category).

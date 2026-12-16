@@ -9,7 +9,7 @@
 ## Build and quality
 - [ ] `composer test:compatibility` passes (PHP changes).
 - [ ] `npm run stylelint` passes (SCSS changes).
-- [ ] `npm run build` succeeds.
+- [ ] `npm run dev` succeeds.
 - [ ] `npm run wp:build` succeeds (block changes).
 - [ ] With `WP_DEBUG` + `WP_DEBUG_LOG`, there are no new notices, warnings or console errors.
 
