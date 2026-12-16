@@ -18,11 +18,11 @@
 import $ from 'jquery';
 
 /**
- * Adds a back to top button when page is scrolled
+ * Adds a back to top button when page is scrolled. If no button_element is provided, a default button is created.
  */
-$.fn.backToTopButton = function (options = {}) {
+$.fn.backToTopButton = function (button_element = null, options = {}) {
 
-    var settings = {
+    let settings = {
         button_text: 'Back to top',
         button_id: 'back-to-top',
         button_class: 'btn btn-default',
@@ -31,25 +31,33 @@ $.fn.backToTopButton = function (options = {}) {
 
     $.extend(settings, options)
 
-    // Create button
-    const $btn = $("<button></button>");
-    $btn.attr({
-        'id': settings.button_id,
-        'class': 'back-to-top ' + settings.button_class,
-    });
+    let $btn = null;
+    if( button_element === null ) {
 
-    // Add icon
-    if (settings.icon_class.length) {
-        $btn.append($("<i class='" + settings.icon_class + "' aria-hidden='true'></i>"));
+		// Create button
+		$btn = $("<button></button>");
+		$btn.attr({
+			'id': settings.button_id,
+			'class': 'back-to-top ' + settings.button_class,
+		});
+
+		// Add icon
+		if (settings.icon_class.length) {
+			$btn.append($("<i class='" + settings.icon_class + "' aria-hidden='true'></i>"));
+		}
+
+		// Add hidden text
+		if (settings.button_text.length) {
+			$btn.append($("<span class='sr-only'>" + settings.button_text + "</span>"));
+		}
+
+		// Append button
+		$('body').append($btn);
+
+    } else {
+        $btn = $(button_element);
     }
 
-    // Add hidden text
-    if (settings.button_text.length) {
-        $btn.append($("<span class='sr-only'>" + settings.button_text + "</span>"));
-    }
-
-    // Append button
-    $('body').append($btn);
 
     // Show/hide button on scroll
     const scrollTrigger = 100, // px
@@ -62,7 +70,8 @@ $.fn.backToTopButton = function (options = {}) {
             }
         };
     backToTop();
-    $(window).on('scroll', backToTop);
+
+    window.addEventListener('scroll', backToTop, {passive: true});
 
     // On button click, scroll o top
     $btn.on('click', function (e) {
