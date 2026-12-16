@@ -22,6 +22,10 @@ final class after_setup_theme
         // Add default posts and comments RSS feed links to head.
         add_theme_support( 'automatic-feed-links' );
 
+        // Load theme translation domain
+        load_textdomain('basetheme', dirname(__DIR__, 3).'/languages/basetheme-'.get_locale().'.mo');
+        load_textdomain('bestproject', dirname(__DIR__, 3).'/languages/bestproject-'.get_locale().'.mo');
+
         /*
          * Let WordPress manage the document title.
          * This theme does not use a hard-coded <title> tag in the document head,
@@ -115,10 +119,6 @@ final class after_setup_theme
                 ],
             ]
         );
-
-        // Load theme translation domain
-        load_textdomain('basetheme', dirname(__DIR__, 3).'/languages/basetheme-'.get_locale().'.mo');
-        load_textdomain('bestproject', dirname(__DIR__, 3).'/languages/bestproject-'.get_locale().'.mo');
     }
 
     /**
