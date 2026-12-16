@@ -1,5 +1,5 @@
 /** @type {import('stylelint').Config} */
-export default {
+module.exports = {
   extends: [
     "stylelint-config-sass-guidelines",
     "stylelint-scss",
@@ -7,7 +7,7 @@ export default {
   rules: {
     "block-no-empty": true,
     "max-nesting-depth": 5,
-    "selector-no-qualifying-type": false,
+    "selector-no-qualifying-type": null,
     "selector-class-pattern": null,
   },
   overrides: [
@@ -15,4 +15,4 @@ export default {
       files: ".dev/**/*.scss"
     }
   ]
-}
+};
