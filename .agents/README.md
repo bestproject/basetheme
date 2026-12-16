@@ -13,9 +13,9 @@ This directory is the source of truth for AI agents working on this theme. `../A
 ## Requirements
 - **PHP:** `8.4+`
 - **WordPress:** `7.1+`
-- **Node.js:** `18+`
-- **npm:** `9+`
-- **WP CLI:** `3+`
+- **Node.js:**
+- **npm:**
+- **WP CLI:**
 
 ## Quick commands
 | Task | Command |
