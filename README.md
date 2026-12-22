@@ -1,13 +1,14 @@
 # BaseTheme
-Source files for a base WordPress theme build on top of Bootstrap.
+A WordPress block theme scaffold.
 
 ## Installation
-- `composer install`
-- `composer build`
-- `npm ci`
+- `composer install` - Install dependencies.
+- `composer build` - Build an installation package.
+- `npm ci` - Install assets dependencies.
 
 ## Development
-- `npm run dev` or `npm run watch` for continuous building.
+- `npm run dev` to build assets for development/testing 
+- `npm run watch` for continuous building.
 
 ## Production
-- `npm run prod` or `npm run watch-prod` for continuous building.
+- `npm run prod` or `npm run build` to build assets for production.

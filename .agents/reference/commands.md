@@ -39,7 +39,7 @@
 ## Generators (`composer make`, `BestProject\Command\Make`)
 | Command | Creates |
 |---|---|
-| `composer make block-style <ns/block> [<ClassName>]` | `.dev/scss/components/block/_<block>.scss` (imported in `_theme.scss` + `editor-styles.scss`), `src/<Theme>/Block/Style/<ClassName>.php`, and the `use` + `add_action('init', ...)` lines in `functions.php` |
+| `composer make block-style <ns/block> [<ClassName>]` | `../../.dev/scss/block` (imported in `_theme.scss` + `editor-styles.scss`), `src/<Theme>/Block/Style/<ClassName>.php`, and the `use` + `add_action('init', ...)` lines in `functions.php` |
 | `composer make plugin-style <name>` (alias `extension-style`) | `.dev/scss/extensions/_<name>.scss`, imported in `_theme.scss` |
 | `composer make component-style <name>` | `.dev/scss/components/_<name>.scss`, imported in `_theme.scss` |
 

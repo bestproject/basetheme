@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="WordPress Block Theme" default="build:clean" basedir="." description="Build an installation package for this WordPress block theme.">
+
+    <property file="./build.properties"/>
+
+    <php expression="date('Y-m-d')" returnProperty="build.date"/>
+    <php expression="date('Y')" returnProperty="build.year"/>
+
+    <target name="test">
+        <echo msg="Test each extension before build"/>
+        <phingcall target="test:compatibility"/>
+    </target>
+
+    <target name="test:compatibility">
+        <echo msg="Testing PHP Compatibility"/>
+        <exec executable="composer" checkreturn="true">
+            <arg value="test:compatibility" />
+        </exec>
+    </target>
+
+    <target name="build:theme">
+        <echo msg="Creating a theme build directory"/>
+        <mkdir dir="./.build/${subpackage}"/>
+
+        <echo msg="Building assets with Vite"/>
+        <exec executable="npm" checkreturn="true" dir=".">
+            <arg value="run" />
+            <arg value="prod" />
+        </exec>
+
+        <echo msg="Building template installer"/>
+
+        <copy todir="./.build/${subpackage}">
+            <fileset dir=".">
+                <include name="**/*"/>
+                <exclude name="node_modules/"/>
+                <exclude name="node_modules/**"/>
+            </fileset>
+            <filterchain>
+                <expandproperties/>
+            </filterchain>
+        </copy>
+
+        <echo msg="Creating a theme zip file."/>
+        <zip destfile="./.build/${subpackage}_v${build.version}_${build.release}.zip" basedir="./.build/${subpackage}"/>
+    </target>
+
+    <target name="build:theme:release">
+        <echo msg="Creating a theme build directory"/>
+        <mkdir dir="./.build/${subpackage}"/>
+
+        <echo msg="Building assets with Vite"/>
+        <exec executable="npm" checkreturn="true" dir=".">
+            <arg value="run" />
+            <arg value="prod" />
+        </exec>
+
+        <echo msg="Building template installer"/>
+
+        <copy todir="./.build/${subpackage}">
+            <fileset dir=".">
+                <include name="**/*"/>
+                <exclude name=".agents"/>
+                <exclude name=".dev/"/>
+                <exclude name=".dev/**"/>
+                <exclude name=".phpcs"/>
+                <exclude name=".phpcs/**"/>
+                <exclude name="node_modules/"/>
+                <exclude name="node_modules/**"/>
+                <exclude name=".editorconfig"/>
+                <exclude name=".gitignore"/>
+                <exclude name="AGENTS.md"/>
+                <exclude name="build.properties"/>
+                <exclude name="build.properties.dist"/>
+                <exclude name="build.xml"/>
+                <exclude name="stylelint.config.cjs"/>
+                <exclude name="vite.config.js"/>
+            </fileset>
+            <filterchain>
+                <expandproperties/>
+            </filterchain>
+        </copy>
+
+        <echo msg="Creating a theme zip file."/>
+        <zip destfile="./.build/${subpackage}_v${build.version}_${build.release}.zip" basedir="./.build/${subpackage}"/>
+    </target>
+
+    <target name="build">
+        <phingcall target="test"/>
+
+        <echo msg="Creating build directory ./.build"/>
+        <mkdir dir="./.build"/>
+
+        <echo msg="Building each of the extensions"/>
+        <phingcall target="build:theme"/>
+    </target>
+
+    <target name="clean">
+        <echo msg="Removing build directory ./.build if exists"/>
+        <delete dir="./.build" includeemptydirs="true"/>
+    </target>
+
+    <target name="build:clean">
+        <echo msg="Creating a clean build."/>
+        <phingcall target="clean"/>
+        <phingcall target="build"/>
+    </target>
+
+</project>

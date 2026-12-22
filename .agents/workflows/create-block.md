@@ -19,7 +19,7 @@ Decide which case applies, in this order of preference:
    # example: composer make block-style core/quote Quote
    ```
    It creates:
-   - `.dev/scss/components/block/_<block>.scss`, imported before `//< Blocks` in **both** `_theme.scss` and
+   - `../../.dev/scss/block`, imported before `//< Blocks` in **both** `_theme.scss` and
      `editor-styles.scss`
    - `src/Basetheme/Block/Style/<ClassName>.php` (extends `BestProject\AutoRegister`)
    - a `use ... as <ClassName>Styles;` line before `//< Block styles use`, and

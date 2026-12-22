@@ -1,6 +1,6 @@
 {
     "name": "bestproject/basetheme",
-    "description": "Wordpress base theme build on Bootstrap 5",
+    "description": "WordPress theme scaffold.",
     "type": "project",
     "license": "MIT",
     "authors": [
@@ -17,7 +17,10 @@
     "minimum-stability": "stable",
     "config": {
         "platform": {
-            "php": "8.4.0"
+            "php": "8.4.29"
+        },
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
         }
     },
     "require-dev": {
@@ -30,19 +33,7 @@
         "php": ">=8.4"
     },
     "scripts": {
-        "post-autoload-dump": [
-            "@build"
-        ],
-        "build": [
-            "BestProject\\Command\\Build::execute"
-        ],
-        "make": [
-            "BestProject\\Command\\Make::execute"
-        ],
-        "test:compatibility": [
-            "@test:compatibility:php"
-        ],
-        "test:compatibility:php": "phpcs --standard=.phpcs/compatibility/php.xml ."
+        "test:compatibility": "phpcs --standard=.phpcs/compatibility/php.xml ."
     },
     "scripts-descriptions": {
         "build": "Build theme."

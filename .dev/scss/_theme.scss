@@ -1,46 +1,15 @@
-//----------------------------------------
-// This is the file where you add your custom sass source files.
-// Try to keep style split into modules/components, this will make it a lot
-// easier to manage.
-//----------------------------------------
-
 
 //> Tools
-@import "tools/layout";
-@import "tools/text";
 //< Tools
 
-//> Components
-@import "components/background";
-@import "components/navbar";
-@import "components/footer";
-@import "components/header";
-@import "components/link";
-@import "components/icons";
-//< Components
-
 //> Blocks
-@import "components/block/buttons";
-@import "components/block/heading";
-@import "components/block/spacer";
-@import "components/block/separator";
-@import "components/block/columns";
-@import "components/block/gallery";
-@import "components/block/container";
-@import "components/block/paragraph";
-@import "components/block/embed";
-@import "components/block/image";
-@import "components/block/list";
-@import "components/block/navigation";
-@import "components/block/query-pagination";
 //< Blocks
 
-//> Pages
-@import "pages/all";
-@import "pages/frontpage";
-@import "pages/subpage";
-//< Pages
+//> Components
+//< Components
 
-//> Plugins
-@import "extensions/contact-form-7";
-//< Plugins
+//> Extensions
+//< Extensions
+
+//> Pages
+//< Pages

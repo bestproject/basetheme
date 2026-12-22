@@ -1,5 +1,9 @@
-./assets
-./node_modules
-./vendor
-./.junie
-./.idea
+assets
+!assets/css/.gitkeep
+!assets/js/.gitkeep
+!assets/images/.gitkeep
+node_modules
+vendor
+.junie
+.idea
+build.properties

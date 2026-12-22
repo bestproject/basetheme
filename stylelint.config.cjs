@@ -1,18 +1,14 @@
 /** @type {import('stylelint').Config} */
-module.exports = {
-  extends: [
-    "stylelint-config-sass-guidelines",
-    "stylelint-scss",
-  ],
+export default {
+  extends: ['stylelint-config-standard-scss'],
+  ignoreFiles: ['**/node_modules/**', '**/vendor/**', '**/dist/**', '**/build/**', '**/*.min.css'],
   rules: {
-    "block-no-empty": true,
-    "max-nesting-depth": 5,
-    "selector-no-qualifying-type": null,
-    "selector-class-pattern": null,
+    // Allow BEM, kebab-case and WordPress/WooCommerce class names
+    'selector-class-pattern': null,
+    // WordPress and plugins use IDs like #wpadminbar, #place_order
+    'selector-id-pattern': null,
+    // Noisy with nested SCSS
+    'no-descending-specificity': null,
+    indentation: 4,
   },
-  overrides: [
-    {
-      files: ".dev/**/*.scss"
-    }
-  ]
 };
