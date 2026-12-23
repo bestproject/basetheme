@@ -8,6 +8,7 @@ These rules apply to every task.
 - When you finish, summarize what changed, which files you touched, and how you verified it.
 - If a requirement is ambiguous, state your assumption explicitly. Do not guess silently.
 - If the prompt is a question, answer it in detail and do not change the code.
+- If a request is against well established industry practices, warn the user.
 
 ## Setup
 1. If `vendor` directory is missing, run `composer install` to install dependencies. 
@@ -20,6 +21,6 @@ These rules apply to every task.
 4. Finish with `../workflows/verify-changes.md` and the relevant `../checklists/`.
 
 ## Scope boundaries
-- Put new theme code in `./src/Basetheme`. Do not modify `./src/BestProject` (the framework layer).
+- Put new PHP Classes in `./src/ThemeName` (where `ThemeName` is the name of the theme).
 - Do not modify `./assets`. It is build output.
 - Use four spaces for indentation in PHP, SCSS and JS (see `.prettierrc.json`).
