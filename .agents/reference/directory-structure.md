@@ -32,6 +32,7 @@
 | `./vendor` | Autoloader and third-party PHP dependencies. |
 | `./.editorconfig` | IDE editor configuration. |
 | `./.gitignore` | Git ignore list. |
+| `./.prettierrc.json` | prettierrc configuration file. |
 | `./build.properties` | Properties for the Phing package build command.  |
 | `./build.properties.dist` | Properties for the Phing package build command (scaffold) |
 | `./build.xml` | Phing build config used to build an installable package. |
