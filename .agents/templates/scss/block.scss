@@ -1,31 +1,18 @@
-// Template: block / block-style partial
-// Create with: composer make block-style <namespace/block> <ClassName>
-// Location: .dev/scss/components/block/_<block>.scss
-// Registered automatically in _theme.scss and editor-styles.scss (//> Blocks).
-// Each `.is-style-<name>` must match a register_block_style() name in src/Basetheme/Block/Style/<ClassName>.php.
-// Remove this header comment after copying.
+/**
+Template: block and style
+Location: .dev/scss/blocks/_block-name.scss
+Include in: .dev/scss/theme.scss before `//< Blocks` and .dev/scss/editor-styles.scss before `//< Blocks`
+Replace: `block-name` in the location above with the name of the block (e.g. `button` for a `core/button` block).
+Replace: `block-class` with the class of a block (e.g. `wp-block-paragraph`).
+Replace: `block-style-name` with the name of a block style (e.g. `fill` for a `core/button` block with a `is-style-fill`
+          class, repeat the rule for every custom block style registered).
+Note: Remove this header comment after copying.
+ */
+.block-class {
+    // Tip: Add general block CSS here and remove the comment
 
-.wp-block-block-name {
-    margin-bottom: map-get($spacers, 3);
-
-    // Default style (no is-style-* class)
-    &:not([class*='is-style']) {
-        padding: map-get($spacers, 3);
-    }
-
-    &.is-style-variant {
-        padding: map-get($spacers, 3);
-        background-color: var(--#{$prefix}primary-bg-subtle);
-
-        @include media-breakpoint-up(lg) {
-            padding: map-get($spacers, 5);
-        }
-    }
-}
-
-// Editor-only adjustments
-.is-root-container {
-    .wp-block-block-name {
-        min-height: to-rem(40);
+    // Custom registered block styles go here
+    &.is-style-block-style-name {
+	    // Tip: Add custom block style CSS here and remove the comment
     }
 }

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Pattern Title
- * Slug: basetheme/pattern-slug
- * Categories: Basetheme
+ * Slug: theme-name/pattern-slug
+ * Categories: ThemeName
  * Description: Short English description of the pattern.
  * Keywords: keyword, another
  * Viewport Width: 1400
@@ -10,7 +10,7 @@
  * Template: block pattern.
  * Location: patterns/<pattern-slug>.php
  * Spec: https://developer.wordpress.org/themes/patterns/registering-patterns/
- * Rules: use core  or theme delivered blocks, palette color slugs and font-size slugs from after_setup_theme.php, translatable strings,
+ * Rules: use core or theme delivered blocks, palette color slugs and font-size slugs translatable strings,
  * and escaped output. Remove these template notes after copying.
  */
 ?>
