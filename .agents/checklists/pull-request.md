@@ -3,14 +3,12 @@
 ## Before you open it
 - [ ] `checklists/implementation.md` is complete.
 - [ ] `checklists/security.md` is complete (if PHP, forms or data handling changed).
-- [ ] `checklists/accessibility.md` is complete (if markup or interaction changed, if required in `AGENTS.md`).
 - [ ] `checklists/responsive.md` is complete (if anything visual changed).
 
 ## Build and quality
 - [ ] `composer test:compatibility` passes (PHP changes).
 - [ ] `npm run stylelint` passes (SCSS changes).
 - [ ] `npm run dev` succeeds.
-- [ ] `npm run wp:build` succeeds (block changes).
 - [ ] With `WP_DEBUG` + `WP_DEBUG_LOG`, there are no new notices, warnings or console errors.
 
 ## Diff hygiene

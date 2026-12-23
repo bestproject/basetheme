@@ -21,7 +21,6 @@
 - [ ] No direct SQL (`$wpdb->query`, raw `$wpdb->prepare` queries). Only WordPress APIs.
 
 ## Configuration
-- [ ] The hardening in `functions.php` is unchanged (XML-RPC, file editing, users REST endpoints). Except situations 
-      where it is explicitly required (user should be notified).
+- [ ] The hardening in `functions.php` is added (disabled XML-RPC, only administrators have access to REST endpoints)
 - [ ] No secrets, API keys or `.env` files are committed.
 - [ ] No debug output (`var_dump`, `print_r`, `error_log` with sensitive data) is left in the code.
