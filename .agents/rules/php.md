@@ -14,3 +14,5 @@
 - Do not edit `vendor/`. Do not add Composer dependencies without asking.
 - Escape on output, sanitize on input, add nonces and capability checks, and never write direct SQL.
 - Keep `functions.php` a loader only. New classes go in `./src/` following the PSR-4 rules.
+- Each PHP class file should include `defined('ABSPATH') || exit;` after namespace/use declaration.
+- Each PHP class file should include `declare(strict_types=1);` before namespace declaration.
