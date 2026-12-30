@@ -47,7 +47,7 @@
 
     <target name="build:theme:release">
         <echo msg="Creating a theme build directory"/>
-        <mkdir dir="./.build/${subpackage}"/>
+        <phingcall target="clean"/>
 
         <echo msg="Building assets with Vite"/>
         <exec executable="npm" checkreturn="true" dir=".">
@@ -61,20 +61,40 @@
             <fileset dir=".">
                 <include name="**/*"/>
                 <exclude name=".agents"/>
+                <exclude name=".agents/**/*"/>
+                <exclude name=".build/"/>
+                <exclude name=".build/**/*"/>
                 <exclude name=".dev/"/>
-                <exclude name=".dev/**"/>
-                <exclude name=".phpcs"/>
-                <exclude name=".phpcs/**"/>
+                <exclude name=".dev/**/*"/>
+                <exclude name=".phpcs/"/>
+                <exclude name=".phpcs/**/*"/>
                 <exclude name="node_modules/"/>
-                <exclude name="node_modules/**"/>
+                <exclude name="node_modules/**/*"/>
                 <exclude name=".editorconfig"/>
                 <exclude name=".gitignore"/>
                 <exclude name="AGENTS.md"/>
                 <exclude name="build.properties"/>
                 <exclude name="build.properties.dist"/>
                 <exclude name="build.xml"/>
+                <exclude name="composer.json"/>
+                <exclude name="composer.lock"/>
+                <exclude name="package.json"/>
+                <exclude name="package-lock.json"/>
+                <exclude name="README.md"/>
+                <exclude name="vendor/dealerdirect"/>
+                <exclude name="vendor/dealerdirect/**/*"/>
+                <exclude name="vendor/phpcompatibility"/>
+                <exclude name="vendor/phpcompatibility/**/*"/>
+                <exclude name="vendor/squizlabs"/>
+                <exclude name="vendor/squizlabs/**/*"/>
+                <exclude name=".prettierrc.json"/>
                 <exclude name="stylelint.config.cjs"/>
                 <exclude name="vite.config.js"/>
+                <exclude name="languages/.gitkeep"/>
+                <exclude name="parts/.gitkeep"/>
+                <exclude name="patterns/.gitkeep"/>
+                <exclude name="src/.gitkeep"/>
+                <exclude name="templates/.gitkeep"/>
             </fileset>
             <filterchain>
                 <expandproperties/>
@@ -87,6 +107,7 @@
 
     <target name="build">
         <phingcall target="test"/>
+        <phingcall target="clean"/>
 
         <echo msg="Creating build directory ./.build"/>
         <mkdir dir="./.build"/>
@@ -98,6 +119,7 @@
     <target name="clean">
         <echo msg="Removing build directory ./.build if exists"/>
         <delete dir="./.build" includeemptydirs="true"/>
+        <mkdir dir="./.build/${subpackage}"/>
     </target>
 
     <target name="build:clean">
