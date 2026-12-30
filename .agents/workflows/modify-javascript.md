@@ -4,11 +4,8 @@ Rules: `../rules/javascript.md`, `../rules/performance.md`, `../rules/accessibil
 Reference: `../reference/javascript-architecture.md`, `../reference/asset-pipeline.md`.
 
 ## Steps
-1. **Find the entry point** that loads the behavior (`webpack.config.js` → `addEntry(...)`):
+1. **Find the entry point** that loads the behavior (`vite.config.js` → `rolldownOptions.rolldownOptions.input`):
    - `theme` → `.dev/js/theme.js` (global)
-   - `lightbox` → `.dev/js/lightbox.js`
-   - `swiper` → `.dev/js/swiper.js`
-   - `backtotop` → `.dev/js/backtotop.js`
 2. **Choose where the code goes:**
    - Reusable behavior goes in a new module, `.dev/js/modules/<name>.js`, as an ES module or a jQuery plugin
      (`$.fn.<name>`), following the existing modules.

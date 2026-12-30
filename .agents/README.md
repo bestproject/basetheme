@@ -1,14 +1,6 @@
-# Agent guide — Basetheme
+# Agent guide
 
 This directory is the source of truth for AI agents working on this theme. `../AGENTS.md` is only a short pointer to it.
-
-## Project at a glance
-- **Type:** hybrid WordPress theme (classic PHP templates + block editor: core blocks, custom blocks, patterns).
-- **Stack:** PHP `8.4+`, WordPress `7.1+`, JavaScript (ES modules), SCSS, Webpack Encore, `@wordpress/scripts` for custom blocks.
-- **Framework:** Bootstrap `5.3`.
-- **Languages:** `pl_PL`, `en_GB`. Every user-facing string must be translatable, with English as the source language.
-- **Accessibility:** as stated in `AGENTS.md`
-- **Dark mode:** as stated in `AGENTS.md`
 
 ## Requirements
 - **PHP:** `8.4+`
